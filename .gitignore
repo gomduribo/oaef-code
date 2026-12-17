@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.egg-info/
+*.pth
+ckpts/
+data/
+runs/
+outputs/
+wandb/

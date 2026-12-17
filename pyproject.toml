@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "oaef"
+version = "1.0.0"
+description = "Object-Aware Epipolar Fusion for multi-view consistent object segmentation"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.0",
+    "torchvision",
+    "numpy",
+    "opencv-python",
+    "pyyaml",
+    "pillow",
+    "matplotlib",
+]
+
+[project.optional-dependencies]
+# rendering CAD templates and the synthetic GSO training scenes
+render = ["nvdiffrast", "trimesh"]
+train = ["wandb"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
